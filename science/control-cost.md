@@ -86,8 +86,9 @@ For sufficiently small $`\Delta`$, the constant alternative in the minimum canno
 
 ```math
 R\le C\Delta\qquad\text{or}\qquad R\le Cb\Delta^2.
-\tag{1}
 ```
+
+**Equation (1).**
 
 Suppose now that $`b\Delta`$ is less than a sufficiently small fixed constant. Either alternative in (1) implies $`R\le C\Delta`$, so $`bR`$ is also small. For $`0\le t\le c_2/b`$, with fixed sufficiently small $`c_2>0`$, we have $`h(t)\ge1/2`$ and the oscillator cosine kernel is at least $`1/2`$. Thus
 
@@ -122,8 +123,9 @@ Hence a necessary condition for full restoration, for arbitrary complex $`u`$, i
 ```math
 \int_0^1\csc\theta\,y\,dt
 =\frac1D\int_0^1\cot\theta\,(\overline{y''}+D^2\overline y)y\,dt .
-\tag{2}
 ```
+
+**Equation (2).**
 
 A shared area trim changes both auxiliary amplitudes equally, so cannot affect (2). Let $`r=y/\sin\theta`$. The clamped data and bounded forcing imply that $`r`$ extends continuously, with zero endpoint values. Integration by parts with the first Dirichlet mode gives
 
@@ -131,8 +133,9 @@ A shared area trim changes both auxiliary amplitudes equally, so cannot affect (
 E:=\int_0^1\sin^2\theta\,|r'|^2\,dt
 =\|y'\|_2^2-\pi^2\|y\|_2^2
 =\Delta\|y\|_2^2\le C\Delta R^2.
-\tag{3}
 ```
+
+**Equation (3).**
 
 The left side of (2) equals $`\int r`$ and satisfies
 
@@ -140,8 +143,9 @@ The left side of (2) equals $`\int r`$ and satisfies
 \left|\int_0^1r\,dt\right|
 \ge\sqrt{2}R-\int_0^1\frac{|z|}{\sin\theta}\,dt
 \ge\sqrt{2}R-C\|z'\|_2\ge cR.
-\tag{4}
 ```
+
+**Equation (4).**
 
 For the middle inequality, use $`|z(t)|\le\sqrt{\min(t,1-t)}\|z'\|_2`$ from Cauchy-Schwarz and the zero endpoint values. The resulting reciprocal-sine weighted bound is integrable.
 
@@ -153,8 +157,9 @@ Q={}&-\int_0^1\sin\theta\cos\theta\,|r'|^2\,dt\\
 &+\pi\int_0^1\overline{r'}r\,dt
 +\Delta\int_0^1\sin\theta\cos\theta\,|r|^2\,dt.
 \end{aligned}
-\tag{5}
 ```
+
+**Equation (5).**
 
 Indeed, substitute $`y=\sin\theta\,r`$, expand its second derivative, then integrate the term $`\sin\theta\cos\theta\,\overline{r''}r`$ by parts. The derivative coefficient is $`2\pi\cos^2\theta-(\sin\theta\cos\theta)'=\pi`$. One may first integrate away from the endpoints; the bounds below show that the boundary terms vanish. The middle integral is purely imaginary.
 
@@ -172,8 +177,9 @@ Division by the sine and differentiation then give
 ```math
 |r(t)|\le C(d(t)+bd(t)^2),\quad
 |r'(t)|\le C(1+bd(t)).
-\tag{6}
 ```
+
+**Equation (6).**
 
 Fix $`0\lt \sigma\lt 1/4`$ and $`m=\sigma+b\sigma^2`$. Split the terms in (5) into endpoint intervals of length $`\sigma`$ and their complement.
 
@@ -204,8 +210,9 @@ The last step uses $`\int_\sigma^{1-\sigma}d(t)^{-3}\,dt\le C/\sigma^2`$. Combin
 ```math
 cR\le C\left(m^2+Rm+\Delta R^2/\sigma\right),
 \qquad m=\sigma+b\sigma^2.
-\tag{7}
 ```
+
+**Equation (7).**
 
 Suppose $`b\Delta^2`$ is less than a sufficiently small positive constant. Equation (1) gives $`R\le C(\Delta+b\Delta^2)`$, so $`R`$ is also small. Choose $`\sigma=K\Delta R`$, with fixed $`K`$ large enough that the final term on the right of (7) is at most $`cR/4`$ including its constant. For small $`\Delta`$ this cutoff is admissible, and
 
@@ -244,8 +251,9 @@ The former vanishes in neighborhoods of the endpoints; the latter is clamped wit
 ```math
 S(q_\ell)\ge c\Delta,\qquad
 0<-S(y_0)\le C\ell^3.
-\tag{8}
 ```
+
+**Equation (8).**
 
 For the first estimate, the difference between $`q_\ell`$ and the first sine is confined to the endpoint layers, has magnitude $`O(\ell)`$, and derivative bounded by a constant. Its Dirichlet energy defect above $`\pi^2`$ is $`O(\ell)`$: the cross term with the sine cancels by integration by parts. Meanwhile $`\|q_\ell\|_2^2`$ stays bounded away from zero. A sufficiently small choice of $`c_0`$ proves the result. For the second estimate, use reflection antisymmetry and the second Dirichlet eigenvalue, and note that $`y_0=O(\ell^2)`$ and $`y_0'=O(\ell)`$ on support of length $`2\ell`$.
 
@@ -298,8 +306,9 @@ L(p_\ell,q_\ell)&\longrightarrow
 L(y_0,q_\ell)&=O(\ell),\\
 \int_0^1 q_\ell\csc\theta\,dt&\longrightarrow1.
 \end{aligned}
-\tag{9}
 ```
+
+**Equation (9).**
 
 For the first line, both endpoint contributions are equal by parity. Substitute $`t=\ell x`$ on the left endpoint layer. Then $`q_\ell\sim\pi\ell Q_0`$, $`p_\ell=\ell P`$, and $`\cot(\pi\ell x)\sim1/(\pi\ell x)`$. The corresponding derivative scalings give the limit
 
