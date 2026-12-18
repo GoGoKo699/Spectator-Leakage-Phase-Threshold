@@ -1,0 +1,89 @@
+# Spectator Leakage–Phase Threshold
+
+This repository studies a fixed three-level weak-leakage control model with
+an inaccessible coherent label. The label selects opposite leakage detunings
+but cannot be read, changed or used for a sector-specific correction. The
+science is organized by topic in science/.
+
+Canonical entrypoints:
+- README.md: scientific question, strict threshold, matched peak cost laws,
+  constructive method, specialist/learning routes, verification and scope.
+- science/README.md: connected scientific route and exact result domains.
+- science/model.md: Hamiltonian, inaccessible label and controls, fixed
+  weak-coupling expansion, two cancellation tasks, shared area trim,
+  conditional reduced CZ embedding.
+- science/threshold.md: first-order leakage amplitude and second-order relative
+  phase, two Fourier closures, clamped oscillator identity, Dirichlet
+  Poincare obstruction including equality, smooth existence construction,
+  real-only baseline.
+- science/full-return.md: auxiliary-return coefficient and common area
+  contribution, two-real-constraint reduction, constructive parity cases
+  pi < delta*T <= 2*pi and delta*T > 2*pi, full-column proof and scope.
+- science/control-cost.md: normalized time, D=delta*T, Delta=D^2-pi^2, weak
+  perturbation parameter lambda=epsilon*T, constant leading pulse; the
+  separate peak-cost lower and upper bounds for base and full-column tasks.
+- science/physical-meaning.md: conditional return phases, schematic
+  dispersive realization, conditional inert-column logical gate embedding,
+  hardware limitations.
+- references/RELATED_WORK.md: primary attribution and closest model
+  comparisons; references/references.bib: source metadata.
+- verification/README.md: run instructions, deterministic cases, numerical
+  evidence boundaries.
+- verification/verify.py and verification/requirements.txt: reproducible
+  perturbative checks and direct integration for the stated examples.
+
+Learning entrypoints:
+- learning/README.md: one source and project-specific learning navigation.
+- learning/BARNES_BRIDGE.md: verified single educational anchor, Barnes et al.,
+  Dynamically corrected gates from geometric space curves, Quantum Science and
+  Technology 7, 023001 (2022); targeted reading, notation mapping, conceptual
+  connections, worked example, and local derivations.
+- learning/MILESTONES.md: exactly M01–M30, 12 background/preliminaries and 18
+  narrative/innovation; prerequisites, targets, conceptual connections and
+  canonical source paths, common to readers.
+
+Reader routes:
+- For the scientific story, read science/model.md, science/threshold.md,
+  science/full-return.md, science/control-cost.md and science/physical-meaning.md.
+- For learning, use the Barnes bridge and M01–M30 alongside the science.
+- For a theorem, use the authoritative proof pages; the summaries and finite
+  examples do not replace proof assumptions.
+- For reproduction, read verification/README.md, install the pinned
+  dependencies and execute python verification/verify.py.
+
+Preserve these scientific distinctions:
+- The spectator label is distinct from the unwanted leakage level, invariant
+  under the Hamiltonian and potentially coherent or reference-entangled.
+- Opposite detunings have fixed magnitude delta>0. Both shared leakage
+  links and leading fixed-axis drive follow the stated control interface.
+  No independent diagonal controls or label operations are available.
+- First-order leakage amplitudes are different from leakage population and
+  from the second-order relative active return phase. They can close even
+  below the joint phase/leakage threshold.
+- The joint phase/leakage and full active-column boundaries are strictly
+  delta*T > pi. Equality is excluded by clamped endpoint derivatives.
+- Necessity for the existence threshold allows arbitrary integrable leading
+  fixed-axis drive of the stated area and bounded complex auxiliary control;
+  constructive sufficiency uses a constant leading drive and imaginary
+  auxiliary control.
+- Full active-column restoration uses a shared order-epsilon^2 resonant area
+  trim and achieves O(epsilon^3) norm error at fixed positive delta and T.
+  Its remaining active and auxiliary coefficients vanish at order two.
+- The matched optimal infima of 1+||u||_infinity near D=pi are
+  Theta((D-pi)^(-1)) for joint leakage/relative phase and
+  Theta((D-pi)^(-2)) for full-column return, ONLY for the fixed constant
+  leading drive. Both lower bounds permit both quadratures. The trim is
+  separately available and its amplitude is not included in the peak cost.
+  No bandwidth bound or exact finite-coupling result follows.
+- The O(epsilon^3) active-column guarantee gives an analogous coherent CZ
+  isometry statement only if the other computational columns are inert
+  under all implemented controls. The physical realization is schematic.
+- Existing literature provides pertinent geometric, perturbative and
+  multilevel control methods. The novelty is the signed-sector
+  obstruction, matching constructions and resource laws in this model,
+  not the general idea of pulse engineering.
+- The numerical suite checks finite deterministic examples. Universal
+  impossibility, achievability and asymptotic optimality are analytical.
+- The learning route is project-intrinsic and the source provides
+  foundations rather than establishing the new results itself.
+
